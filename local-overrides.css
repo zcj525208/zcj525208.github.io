@@ -1,0 +1,36 @@
+html {
+    font-size: 16.5px;
+}
+
+@media (min-width: 1200px) {
+    .container-lg,
+    .container-xl {
+        max-width: 1280px;
+    }
+}
+
+.text-profile-bio {
+    font-size: 1.02rem;
+    line-height: 1.82;
+}
+
+.text-profile-position {
+    line-height: 1.55;
+}
+
+.sidebar-profile-card .figure {
+    margin-bottom: 1.35rem;
+}
+
+@media (min-width: 768px) {
+    .sidebar-profile-card .figure-img {
+        width: 102%;
+        max-width: 102%;
+        margin-left: -1%;
+    }
+
+    .layout2-profile-card .figure-img {
+        width: 216px !important;
+        height: 216px !important;
+    }
+}
